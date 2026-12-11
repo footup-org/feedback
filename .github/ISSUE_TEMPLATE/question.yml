@@ -1,0 +1,13 @@
+name: Ask a question
+description: A question about using the app
+labels: ["question", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: "⚠️ Issues are public. Never post your phone number or any other personal data."
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
